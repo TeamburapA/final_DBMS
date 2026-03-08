@@ -22,7 +22,7 @@ async function initDb() {
             config.host = process.env.MYSQLHOST || process.env.MYSQL_HOST || 'localhost';
             config.port = parseInt(process.env.MYSQLPORT || process.env.MYSQL_PORT || '3306');
             config.user = process.env.MYSQLUSER || process.env.MYSQL_USER || 'root';
-            config.password = process.env.MYSQLPASSWORD || process.env.MYSQL_PASSWORD || '167349943167';
+            config.password = process.env.MYSQLPASSWORD || process.env.MYSQL_PASSWORD || '';
             config.database = process.env.MYSQLDATABASE || process.env.MYSQL_DATABASE || 'mansion_pos';
         }
 
